@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Thank You | Cyber Security Webinar{% endblock %}
+
+{% block content %}
+<section class="section">
+  <h1>Thank you for registering (POC)</h1>
+  <p>
+    Your details have been captured in this demo environment.
+    In the final production setup, this page will confirm the real webinar slot and
+    give you joining instructions or a link to WhatsApp / email.
+  </p>
+  <p style="margin-top:10px;">
+    <a href="{{ url_for('webinar') }}">← Back to webinar page</a>
+  </p>
+</section>
+{% endblock %}

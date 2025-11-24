@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}I Am Cyber Soldier{% endblock %}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{% block meta_description %}{% endblock %}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="header">
+      <div class="logo">I AM <span>CYBER SOLDIER</span></div>
+        <nav class="nav">
+        <a href="{{ url_for('index') }}">Home</a>
+        <a href="{{ url_for('about') }}">About</a>
+        <a href="{{ url_for('courses') }}">Courses</a>
+        <a href="{{ url_for('webinar') }}">Webinar</a>
+        </nav>
+    </header>
+
+    {% block content %}{% endblock %}
+
+    <footer class="footer">
+      POC Cyber Security Training Site • Built with Flask<br>
+      Final production version will run on client’s main domain.
+    </footer>
+  </div>
+</body>
+</html>

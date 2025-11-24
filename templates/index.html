@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Cyber Security Training | I Am Cyber Soldier{% endblock %}
+{% block meta_description %}POC site for cyber security training, webinars and programs.{% endblock %}
+
+{% block content %}
+<section class="section hero">
+  <div class="hero-text">
+    <h1 class="hero-title">
+      Train to become a <span>Cyber Soldier</span>
+    </h1>
+    <p class="hero-subtitle">
+      Hands-on cyber security learning: webinars, courses and mentorship for students,
+      freshers and working professionals.
+    </p>
+    <p class="hero-meta">
+      This is a Proof of Concept built by Amit to demonstrate the new website and webinar flow.
+      The final version will live on the main iamcybersoldier.com domain.
+    </p>
+    <button class="btn btn-primary" onclick="window.location='{{ url_for('webinar') }}'">
+      View Webinar Demo
+    </button>
+  </div>
+  <div class="hero-side">
+    <div class="section">
+      <h2>What this POC shows</h2>
+      <p>
+        ✅ Modern cyber-themed design<br>
+        ✅ Webinar registration form & CTA flow<br>
+        ✅ Mobile-friendly layout<br>
+        ✅ Flask-based backend ready for further integrations
+      </p>
+    </div>
+  </div>
+</section>
+{% endblock %}
